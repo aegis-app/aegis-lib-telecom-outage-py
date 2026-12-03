@@ -1,0 +1,62 @@
+[
+  {
+    "id": "4005",
+    "title": "【復旧】パートナー回線エリア・au回線をご利用のお客様において、大雪の影響により、一部エリアで通信サービスがご利用できない、またはご利用しづらい状況について（11月25日午前9時50分時点）",
+    "status": "recovered",
+    "url": "https://network.mobile.rakuten.co.jp/information/failure/4005/"
+  },
+  {
+    "id": "4003",
+    "title": "【復旧】悪天候の影響により、一部のお客様において通信サービスがご利用できない、またはご利用しづらい状況について（11月25日午前9時00分時点）",
+    "status": "recovered",
+    "url": "https://network.mobile.rakuten.co.jp/information/failure/4003/"
+  },
+  {
+    "id": "4001",
+    "title": "【復旧】ドコモ回線をご利用の一部のお客様において、通信サービスがご利用できない、またはご利用しづらい状況について（11月26日午前9時20分時点）",
+    "status": "recovered",
+    "url": "https://network.mobile.rakuten.co.jp/information/failure/4001/"
+  },
+  {
+    "id": "3981",
+    "title": "【復旧】ドコモ回線をご利用のお客様において、熊本県の一部エリアで通信サービスがご利用しづらい状況について（11月8日午後1時50分時点）",
+    "status": "recovered",
+    "url": "https://network.mobile.rakuten.co.jp/information/failure/3981/"
+  },
+  {
+    "id": "3977",
+    "title": "【復旧】楽天モバイルと他の通信会社との乗り換え手続き（MNP）が一部できない事象について（11月6日午後5時10分時点）",
+    "status": "recovered",
+    "url": "https://network.mobile.rakuten.co.jp/information/failure/3977/"
+  },
+  {
+    "id": "3973",
+    "title": "【訂正】ドコモ回線をご利用のお客様において、一部エリアで通信サービスがご利用しづらい状況について（11月5日午後6時40分時点）",
+    "status": "degraded",
+    "url": "https://network.mobile.rakuten.co.jp/information/failure/3973/"
+  },
+  {
+    "id": "3969",
+    "title": "【復旧】楽天モバイルの一部サービスがご利用できない事象について（11月4日午前9時00分時点）",
+    "status": "recovered",
+    "url": "https://network.mobile.rakuten.co.jp/information/failure/3969/"
+  },
+  {
+    "id": "3959",
+    "title": "【復旧】ドコモ回線をご利用のお客様において、一部エリアで通信サービスがご利用しづらい状況について（11月1日午後3時30分時点）",
+    "status": "recovered",
+    "url": "https://network.mobile.rakuten.co.jp/information/failure/3959/"
+  },
+  {
+    "id": "3956",
+    "title": "【復旧】一部のお客様においてmy 楽天モバイル 機能が開けない事象について（10月30日午前11時40分時点）",
+    "status": "recovered",
+    "url": "https://network.mobile.rakuten.co.jp/information/failure/3956/"
+  },
+  {
+    "id": "3910",
+    "title": "【復旧】台風30号の影響により、一部のお客様において通信サービスがご利用できない、またはご利用しづらい状況について（10月27日午前9時30分時点）",
+    "status": "recovered",
+    "url": "https://network.mobile.rakuten.co.jp/information/failure/3910/"
+  }
+]
