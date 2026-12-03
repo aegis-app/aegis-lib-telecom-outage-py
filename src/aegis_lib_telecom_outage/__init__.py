@@ -94,4 +94,4 @@ __all__ = [
     "status_from_incident_title",
 ]
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
